@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-primary antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-surface/80 backdrop-blur-md border border-border;
+  }
+  
+  .glass-card {
+    @apply glass rounded-xl shadow-2xl shadow-black/50;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-primary text-background font-medium rounded-lg transition-all hover:opacity-90 active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-surface border border-border text-primary font-medium rounded-lg transition-all hover:bg-accent active:scale-[0.98];
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-br from-white to-white/60;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full hover:bg-accent;
+}
