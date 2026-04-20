@@ -129,11 +129,11 @@ const Header = ({ isOpen, setIsOpen }) => {
         </button>
         <div className="flex items-center gap-3 pl-6 border-l border-border">
           <div className="text-right">
-            <p className="text-sm font-medium text-primary">Bashayer</p>
+            <p className="text-sm font-medium text-primary">Klear</p>
             <p className="text-[10px] text-primary-muted tracking-widest uppercase">Admin</p>
           </div>
           <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center border border-border overflow-hidden">
-            <img src="https://ui-avatars.com/api/?name=Bashayer&background=151517&color=FAFAFA" alt="Avatar" />
+            <img src="https://ui-avatars.com/api/?name=Klear&background=151517&color=FAFAFA" alt="Avatar" />
           </div>
         </div>
       </div>

@@ -12,7 +12,7 @@ import {
 import DashboardLayout from '../components/DashboardLayout';
 
 const Referrals = () => {
-  const referralLink = "https://base44.io/ref/bashayer44";
+  const referralLink = "https://base44.io/ref/klear44";
 
   return (
     <DashboardLayout>
